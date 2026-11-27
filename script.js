@@ -7,25 +7,27 @@ const translations = {
     "nav.stack": "ทักษะ",
     "nav.contact": "ติดต่อ",
     "hero.badge": "เปิดรับงาน Freelance และพิจารณา Full-time บางตำแหน่ง · กรุงเทพฯ / Remote",
-    "hero.title": "Full Stack & WordPress Developer ที่สร้างเว็บและระบบธุรกิจด้วย AI-Assisted Workflow",
-    "hero.subtitle": "ประสบการณ์กว่า 10 ปี ทั้งรับทำเว็บไซต์ WordPress & WooCommerce, พัฒนา Web Application (Next.js / TypeScript / Node.js / PHP) และพัฒนาเครื่องมือ Open-Source สำหรับ AI Coding Agents",
+    "hero.title1": "พัฒนาเว็บแอปและระบบธุรกิจ",
+    "hero.title2": "WordPress & AI-Assisted Full Stack",
+    "hero.subtitle": "ณัฐรุจ สัตตานม (Nuttaruj Sattanom) — Full Stack & WordPress Developer ประสบการณ์กว่า 10 ปี ปิดงานบน Fastwork แล้ว 67 ออเดอร์ (4.9–5.0 ★) พร้อมชุดเครื่องมือ Open-Source สำหรับ AI Coding Agents",
     "hero.ctaProjects": "ดูผลงานบน GitHub",
-    "hero.ctaFastwork": "ดูโปรไฟล์ Fastwork (4.9 ★ · 67 งาน)",
-    "metrics.exp": "ประสบการณ์พัฒนาเว็บ (ตั้งแต่ปี 2014)",
+    "hero.ctaFastwork": "Fastwork (67 งาน ★)",
+    "hero.location": "กรุงเทพมหานคร, ประเทศไทย",
+    "metrics.exp": "ประสบการณ์ Full Stack (ตั้งแต่ปี 2014)",
     "metrics.orders": "ออเดอร์สำเร็จบน Fastwork (56 ลูกค้า)",
     "metrics.rating": "ลูกค้ากลับมาจ้างซ้ำ 11 ราย · 46 รีวิว",
     "metrics.oss": "โปรเจกต์ Open-Source บน GitHub",
     "services.eyebrow": "ความเชี่ยวชาญ",
-    "services.title": "บริการและขอบเขตงานที่รับ",
+    "services.title": "บริการและระบบที่เชี่ยวชาญ",
     "services.desc": "ดูแลครบวงจรตั้งแต่วางโครงสร้าง พัฒนาระบบ ทดสอบอัตโนมัติ จนถึงส่งมอบและดูแลต่อ",
-    "services.c1.badge": "ปิดงานแล้ว 37+7 ออเดอร์",
+    "services.c1.badge": "ปิดงานแล้ว 37 + 7 ออเดอร์",
     "services.c1.title": "Custom WordPress & WooCommerce",
     "services.c1.body": "พัฒนา Theme และ Plugin เฉพาะทาง (PHP), WP-CLI, เชื่อมต่อ REST API, ปรับแต่ง Elementor / Divi / Oxygen / Bricks, ACF, WPML, ปรับความเร็วเว็บ และย้ายโฮสติ้ง",
     "services.c2.badge": "ปิดงานแล้ว 23 ออเดอร์",
     "services.c2.title": "Full Stack Web Application & ระบบธุรกิจ",
     "services.c2.body": "พัฒนาเว็บแอปพลิเคชันและ Dashboard ธุรกิจด้วย Next.js, React, TypeScript, Node.js, PostgreSQL / MySQL, Docker และ Cloudflare serverless",
     "services.c3.badge": "Open-Source Ecosystem",
-    "services.c3.title": "AI-Assisted Engineering & QA Automation",
+    "services.c3.title": "AI-Assisted Dev & QA Automation",
     "services.c3.body": "พัฒนา MCP Servers และ Multi-CLI Workflow สำหรับ Codex, Claude Code, Cursor, Gemini พร้อมระบบทดสอบ UI, Accessibility และฐานข้อมูลอัตโนมัติด้วย Playwright / axe-core",
     "projects.eyebrow": "Open Source",
     "projects.title": "ผลงานเด่นบน GitHub",
@@ -34,7 +36,7 @@ const translations = {
     "filter.ai": "AI & QA",
     "p.wplab": "ชุดเครื่องมือ WordPress Operations (139 MCP tools + 15 skills) รองรับการเชื่อมต่อผ่าน Local, REST, SSH และ Docker พร้อมตัวจัดการ Page Builders, WooCommerce และปลั๊กอินเสริม rolepod-wp ที่มีระบบตรวจความปลอดภัยโค้ดสองชั้น",
     "p.docs": "หน้าแนะนำการใช้งาน ↗",
-    "p.rolepod": "ระบบ Multi-Agent Engineering Workflow สำหรับ Codex CLI, Claude Code, Cursor, Antigravity, Gemini และ opencode ครอบคลุมตั้งแต่ Define → Plan → Test-First Build → Code Review → Ship",
+    "p.rolepod": "ระบบ Multi-Agent Engineering Workflow สำหรับ Codex CLI, Claude Code, Cursor, Antigravity, Gemini และ opencode ที่วางมาตรฐานการพัฒนาและการตรวจสอบโค้ดในทุกขั้นตอน",
     "p.uiproof": "MCP Server ทดสอบ UI เว็บและแอปมือถืออัตโนมัติ (33 tools, 9 skills) ตรวจ WCAG Accessibility (axe-core), วัด Core Web Vitals, เทียบภาพ Visual Diff และสร้างโค้ด E2E Test",
     "p.dblab": "เครื่องมือตรวจสอบและป้องกันความผิดพลาดบน PostgreSQL ทั้งตรวจ Schema, อ่าน EXPLAIN Plan, เทียบ Schema Drift กับ SQLAlchemy และบังคับยืนยัน Transaction ก่อนแก้ไขข้อมูล",
     "p.brain": "Binary ความจำข้าม Session สำหรับ AI Coding Agents พัฒนาด้วย Rust + SQLite รองรับการค้นหา Hybrid Search 101 ภาษา (รวมภาษาไทย) โดยไม่ต้องรัน Service ค้างไว้",
@@ -56,7 +58,7 @@ const translations = {
     "stack.be": "Backend, ฐานข้อมูล & Cloud",
     "stack.ai": "AI Coding Tools, QA & DevOps",
     "contact.eyebrow": "ติดต่องาน",
-    "contact.title": "พร้อมรับงาน Freelance และพิจารณา Full-time บางตำแหน่ง",
+    "contact.title": "พร้อมร่วมงานทั้ง Freelance และ Full-time บางตำแหน่ง",
     "contact.desc": "ทำงานแบบ Remote ได้เต็มรูปแบบ (ประจำอยู่กรุงเทพฯ) งาน Freelance เสนอราคาตามขอบเขตงาน และพิจารณา Full-time ที่ 90,000+ บาท/เดือน",
     "contact.copy": "คัดลอก",
     "contact.copied": "คัดลอกแล้ว",
@@ -103,6 +105,28 @@ if (initialParam === "th" || (!initialParam && savedLang === "th")) {
   applyLang("th");
 }
 
+// Theme toggle
+const themeBtn = document.getElementById("theme-toggle");
+function applyTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  try {
+    localStorage.setItem("nuttaruj_theme", theme);
+  } catch (_) {}
+}
+
+let savedTheme = null;
+try {
+  savedTheme = localStorage.getItem("nuttaruj_theme");
+} catch (_) {}
+if (savedTheme === "light" || savedTheme === "dark") {
+  applyTheme(savedTheme);
+}
+
+themeBtn?.addEventListener("click", () => {
+  const cur = document.documentElement.getAttribute("data-theme") || "dark";
+  applyTheme(cur === "dark" ? "light" : "dark");
+});
+
 // Project category filtering
 const filterBtns = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
@@ -115,6 +139,15 @@ filterBtns.forEach((btn) => {
       const cats = (card.dataset.category || "").split(" ");
       card.classList.toggle("hidden", filter !== "all" && !cats.includes(filter));
     });
+  });
+});
+
+// Spotlight cursor tracking
+document.querySelectorAll(".spotlight").forEach((el) => {
+  el.addEventListener("mousemove", (e) => {
+    const rect = el.getBoundingClientRect();
+    el.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+    el.style.setProperty("--my", `${e.clientY - rect.top}px`);
   });
 });
 
