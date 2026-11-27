@@ -59,7 +59,7 @@ const translations = {
     "stack.ai": "AI Coding Tools, QA & DevOps",
     "contact.eyebrow": "ติดต่องาน",
     "contact.title": "พร้อมร่วมงานทั้ง Freelance และ Full-time บางตำแหน่ง",
-    "contact.desc": "ทำงานแบบ Remote ได้เต็มรูปแบบ (ประจำอยู่กรุงเทพฯ) งาน Freelance เสนอราคาตามขอบเขตงาน และพิจารณา Full-time ที่ 90,000+ บาท/เดือน",
+    "contact.desc": "ทำงานแบบ Remote ได้เต็มรูปแบบ (ประจำอยู่กรุงเทพฯ) รับงาน Freelance (ประเมินราคาตามขอบเขตงาน) และพิจารณาตำแหน่ง Full-Time ระดับ Tech Lead / Senior Full Stack ที่เหมาะสม",
     "contact.copy": "คัดลอก",
     "contact.copied": "คัดลอกแล้ว",
     "contact.emailBtn": "ส่งอีเมลติดต่อ"
