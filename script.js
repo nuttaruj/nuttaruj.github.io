@@ -9,7 +9,7 @@ const translations = {
     "hero.badge": "เปิดรับงาน Freelance และพิจารณา Full-time บางตำแหน่ง · กรุงเทพฯ / Remote",
     "hero.title1": "พัฒนาเว็บแอปและระบบธุรกิจ",
     "hero.title2": "WordPress & AI-Assisted Full Stack",
-    "hero.subtitle": "Nuttaruj Sattanom — Full Stack & WordPress Developer ประสบการณ์กว่า 10 ปี พร้อมคะแนนรีวิวจากลูกค้า 4.9–5.0 ★ และชุดเครื่องมือ Open-Source สำหรับ AI Coding Agents",
+    "hero.subtitle": "ณัฐรุจน์ ศรัทธาน้อม (Nuttaruj Sattanom) — Full Stack & WordPress Developer ประสบการณ์กว่า 10 ปี พร้อมคะแนนรีวิวจากลูกค้า 4.9–5.0 ★ และชุดเครื่องมือ Open-Source สำหรับ AI Coding Agents",
     "hero.ctaProjects": "ดูผลงานบน GitHub",
     "hero.ctaFastwork": "Fastwork (4.9–5.0 ★)",
     "hero.location": "กรุงเทพมหานคร, ประเทศไทย",
