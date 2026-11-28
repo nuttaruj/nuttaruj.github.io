@@ -1,153 +1,145 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nuttaruj Sattanom — Tech Lead · Full Stack &amp; WordPress Architect</title>
-  <meta name="description" content="Nuttaruj Sattanom — Tech Lead &amp; Full Stack Developer (10+ years) specializing in Next.js, TypeScript, WordPress/WooCommerce, and AI-assisted engineering." />
+  <title>Nuttaruj Sattanom — Tech Lead · Web Apps, WordPress &amp; Team Delivery</title>
+  <meta name="description" content="Nuttaruj Sattanom — Tech Lead with 10+ years helping businesses and product teams build user-friendly websites, WordPress/WooCommerce stores, and custom web applications." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
-  <!-- Full-Width Sticky Glass Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-link">
-        <span class="brand-mark">NS</span>
-        <span class="brand-name">nuttaruj<span class="brand-accent">.dev</span></span>
+        <span class="brand-badge">NS</span>
+        <span class="brand-text">Nuttaruj<span>.dev</span></span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#services" data-i18n="nav_services">Services</a>
-        <a href="#live-apps" data-i18n="nav_apps">Live Apps</a>
+      <nav class="site-nav">
+        <a href="#live-apps" data-i18n="nav_apps">Work &amp; Demos</a>
+        <a href="#services" data-i18n="nav_services">How I Help</a>
         <a href="#open-source" data-i18n="nav_oss">Open Source</a>
         <a href="#experience" data-i18n="nav_exp">Experience</a>
-        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#stack" data-i18n="nav_stack">Skills</a>
       </nav>
 
       <div class="header-actions">
-        <button id="theme-toggle" type="button" class="icon-btn" onclick="toggleTheme()" aria-label="Toggle theme">
-          <span id="theme-icon">☀</span>
+        <button id="theme-toggle" onclick="toggleTheme()" class="icon-btn" aria-label="Toggle theme">
+          <span id="theme-icon">☾</span>
         </button>
-        <button id="lang-toggle" type="button" class="lang-btn" onclick="toggleLang()">
-          TH
-        </button>
-        <a href="#contact" class="nav-cta" data-i18n="nav_contact">Contact</a>
+        <button id="lang-toggle" onclick="toggleLang()" class="lang-btn">TH</button>
+        <a href="#contact" class="nav-cta" data-i18n="nav_contact">Let’s Talk</a>
       </div>
     </div>
   </header>
 
-  <!-- HERO SECTION WITH 3D AMBIENT CANVAS -->
   <section id="top" class="hero-section">
     <canvas id="hero-3d-canvas" class="hero-canvas" aria-hidden="true"></canvas>
-    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="hero-veil"></div>
 
     <div class="container hero-grid">
-      <!-- Hero Left -->
       <div class="hero-left">
-        <div class="hero-badge">
-          <span class="live-dot" style="background: var(--live-color);"></span>
-          <span data-i18n="hero_badge">Available for Freelance &amp; Select Full-Time · Bangkok / Remote</span>
+        <div class="availability-pill">
+          <span class="live-dot status-dot"></span>
+          <span data-i18n="hero_badge">Open to Work &amp; Select Projects · Bangkok &amp; Remote</span>
         </div>
 
-        <div>
+        <div class="hero-heading-group">
           <h1 class="hero-title">
-            <span style="display:block;" data-i18n="hero_first">Nuttaruj</span>
-            <span class="hero-title-accent" data-i18n="hero_last">Sattanom</span>
+            <span data-i18n="hero_first">Nuttaruj</span>
+            <span class="hero-last" data-i18n="hero_last">Sattanom</span>
           </h1>
           <div class="hero-role" data-i18n="hero_role">
-            TECH LEAD · FULL STACK &amp; WORDPRESS ARCHITECT
+            Tech Lead · Full Stack &amp; WordPress Architect
           </div>
         </div>
 
         <p class="hero-bio" data-i18n="hero_bio">
-          10+ years architecting scalable web applications, custom WordPress/WooCommerce systems, and AI-assisted engineering workflows with verified 4.9–5.0 ★ client ratings.
+          Over 10 years helping businesses and product teams build user-friendly websites and web applications—delivered on time with clear communication and reliable support (4.9–5.0 ★ client ratings).
         </p>
 
-        <div class="hero-ctas">
-          <a href="#live-apps" class="btn-primary" data-i18n="cta_apps">Explore Live Apps →</a>
+        <div class="hero-actions">
+          <a href="#live-apps" class="btn-primary" data-i18n="cta_apps">View Live Work →</a>
           <a href="https://fastwork.com/user/nuttaruj" target="_blank" rel="noopener noreferrer" class="btn-secondary">
             <span>Fastwork (<span style="color: var(--accent-gold);">4.9–5.0 ★</span>)</span>
           </a>
-          <a href="https://github.com/nuttaruj" target="_blank" rel="noopener noreferrer" class="btn-ghost">
-            GitHub ↗
-          </a>
+          <a href="https://github.com/nuttaruj" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub ↗</a>
         </div>
       </div>
 
-      <!-- Hero Right: 3D Tilt Executive Capability Card -->
-      <div>
-        <div class="surface-card tilt-card exec-card" data-tilt="true">
-          <div class="exec-header">
-            <div style="display:flex;align-items:center;gap:14px;">
+      <div class="hero-right">
+        <div class="surface-card tilt-card profile-card" data-tilt="true">
+          <div class="profile-header">
+            <div class="profile-identity">
               <div class="avatar-slot">
                 NS
                 <span class="avatar-dot"></span>
               </div>
               <div>
-                <div style="font-size:16px;font-weight:700;" data-i18n="card_name">Nuttaruj Sattanom</div>
-                <div style="font-size:12px;color:var(--ink-secondary);" data-i18n="card_loc">Tech Lead · Bangkok, Thailand</div>
+                <div class="profile-name" data-i18n="card_name">Nuttaruj Sattanom</div>
+                <div class="profile-loc" data-i18n="card_loc">Bangkok, Thailand · Hybrid / Remote</div>
               </div>
             </div>
-            <span class="exec-pill">EXECUTIVE</span>
+            <span class="profile-pill" data-i18n="card_pill">Collaborator</span>
           </div>
 
           <div class="cap-list">
-            <div class="cap-row">
+            <div class="cap-item">
               <div class="cap-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
               </div>
               <div>
-                <div style="font-size:12.5px;font-weight:700;" data-i18n="cap1_t">Custom WordPress &amp; WooCommerce</div>
-                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-secondary);">PHP 8 · Plugins · WP-CLI · Technical SEO</div>
+                <div class="cap-title" data-i18n="cap1_t">Business Websites &amp; E-Commerce</div>
+                <div class="cap-desc" data-i18n="cap1_d">WordPress &amp; WooCommerce sites that teams can easily update.</div>
               </div>
             </div>
 
-            <div class="cap-row">
+            <div class="cap-item">
               <div class="cap-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
               </div>
               <div>
-                <div style="font-size:12.5px;font-weight:700;" data-i18n="cap2_t">Full Stack Web Apps</div>
-                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-secondary);">Next.js · TypeScript · Node.js · PostgreSQL</div>
+                <div class="cap-title" data-i18n="cap2_t">Custom Web Applications</div>
+                <div class="cap-desc" data-i18n="cap2_d">Dashboards, booking flows &amp; internal tools built for daily users.</div>
               </div>
             </div>
 
-            <div class="cap-row">
+            <div class="cap-item">
               <div class="cap-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4z"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
               </div>
               <div>
-                <div style="font-size:12.5px;font-weight:700;" data-i18n="cap3_t">AI-Assisted Dev &amp; QA</div>
-                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-secondary);">Codex · Claude · Cursor · Playwright · axe-core</div>
+                <div class="cap-title" data-i18n="cap3_t">Team Planning &amp; On-Time Delivery</div>
+                <div class="cap-desc" data-i18n="cap3_d">System planning, quality checks &amp; AI workflow automation.</div>
               </div>
             </div>
 
-            <div class="cap-row">
+            <div class="cap-item">
               <div class="cap-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               </div>
               <div>
-                <div style="font-size:12.5px;font-weight:700;" data-i18n="cap4_t">Architecture &amp; APIs</div>
-                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-secondary);">REST · SSRF Guard · Row Locks · Docker</div>
+                <div class="cap-title" data-i18n="cap4_t">Clear Communication · BKK &amp; Remote</div>
+                <div class="cap-desc" data-i18n="cap4_d">Smooth collaboration with HR, PMs, designers &amp; stakeholders.</div>
               </div>
             </div>
           </div>
 
           <div class="kpi-grid">
             <div class="elevated-box kpi-cell">
-              <div class="kpi-val" style="color:var(--accent-name);">10+</div>
-              <div class="kpi-lbl" data-i18n="kpi_yrs">Years</div>
+              <div class="kpi-val tabular-nums" style="color: var(--accent-name);">10+ yrs</div>
+              <div class="kpi-label" data-i18n="kpi_yrs">Experience</div>
             </div>
             <div class="elevated-box kpi-cell">
-              <div class="kpi-val" style="color:var(--accent-gold);">4.9–5.0 ★</div>
-              <div class="kpi-lbl" data-i18n="kpi_rat">Rating</div>
+              <div class="kpi-val tabular-nums" style="color: var(--accent-gold);">4.9–5.0 ★</div>
+              <div class="kpi-label" data-i18n="kpi_rat">Client Rating</div>
             </div>
             <div class="elevated-box kpi-cell">
-              <div class="kpi-val" style="color:var(--live-color);">3 Apps</div>
-              <div class="kpi-lbl" data-i18n="kpi_live">Live Now</div>
+              <div class="kpi-val tabular-nums" style="color: var(--live-color);">3 Apps</div>
+              <div class="kpi-label" data-i18n="kpi_live">Live Demos</div>
             </div>
           </div>
         </div>
@@ -156,316 +148,324 @@
   </section>
 
   <main class="container main-content">
-    <!-- FEATURED LIVE APPS -->
-    <section id="live-apps" style="display:flex;flex-direction:column;gap:28px;">
-      <div class="section-head section-head-row">
+    <section id="live-apps" class="apps-section">
+      <div class="section-header section-header-row">
         <div>
-          <div class="eyebrow" data-i18n="apps_eyebrow">FEATURED LIVE APPS</div>
-          <h2 class="section-title" data-i18n="apps_title">Interactive Full-Stack Demos on Vercel</h2>
+          <div class="section-eyebrow" data-i18n="apps_eyebrow">Featured Live Demos</div>
+          <h2 class="section-title" data-i18n="apps_title">Real Web Apps You Can Try Right Now</h2>
         </div>
-        <p style="margin:0;font-size:14px;color:var(--ink-secondary);" data-i18n="apps_sub">No-login live production demos built with Next.js 15 &amp; TypeScript.</p>
+        <p class="section-sub" data-i18n="apps_sub">No sign-up needed — click any live demo to test the user experience.</p>
       </div>
 
-      <div class="grid-3">
-        <!-- App 1: TraceVane -->
+      <div class="apps-grid">
         <article class="surface-card tilt-card app-card" data-tilt="true">
           <div>
-            <div class="mockup-wrap">
-              <div class="browser-frame" style="background:#FFFFFF;color:#0F172A;">
-                <div class="browser-bar" style="border-bottom:1px solid #E2E8F0;background:#F8FAFC;">
-                  <div class="dots">
-                    <span class="dot" style="background:#FB7185;"></span>
-                    <span class="dot" style="background:#FBBF24;"></span>
-                    <span class="dot" style="background:#34D399;"></span>
-                    <span style="margin-left:4px;color:#64748B;">tracevane-five.vercel.app</span>
+            <div class="mockup-stage">
+              <div class="browser-frame browser-frame-light">
+                <div class="browser-bar browser-bar-light">
+                  <div class="browser-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-amber"></span>
+                    <span class="dot-green"></span>
+                    <span class="font-mono browser-url">tracevane-five.vercel.app</span>
                   </div>
-                  <span class="live-pill" style="background:#ECFDF5;border:1px solid #A7F3D0;color:#047857;">
-                    <span class="live-dot" style="background:#10B981;"></span>LIVE
+                  <span class="live-badge-light">
+                    <span class="live-dot live-badge-dot"></span>LIVE
                   </span>
                 </div>
-                <div style="padding:14px;display:flex;flex-direction:column;gap:10px;">
-                  <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div class="mockup-body">
+                  <div class="mockup-top">
                     <div>
-                      <div style="font-size:11px;font-weight:700;">Inspect any website in 10s</div>
-                      <div style="font-family:var(--font-mono);font-size:9px;color:#64748B;">TLS · HSTS · CSP · GEO /llms.txt</div>
+                      <div class="mockup-heading-light">Website Health Score</div>
+                      <div class="mockup-sub-light">Checked in 10 seconds · Ready</div>
                     </div>
-                    <div style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:999px;border:2px solid #818CF8;background:#EEF2FF;font-family:var(--font-mono);font-size:12px;font-weight:700;color:#4338CA;">94</div>
+                    <div class="score-ring">94</div>
                   </div>
-                  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-family:var(--font-mono);font-size:9px;">
-                    <div style="border-radius:4px;background:#F1F5F9;padding:4px 6px;color:#334155;">Security ✓</div>
-                    <div style="border-radius:4px;background:#F1F5F9;padding:4px 6px;color:#334155;">SEO/OG ✓</div>
-                    <div style="border-radius:4px;background:#F1F5F9;padding:4px 6px;color:#334155;">GPTBot ✓</div>
+                  <div class="mockup-pills-3">
+                    <div class="pill-zinc">Fast ✓</div>
+                    <div class="pill-zinc">SSL Safe ✓</div>
+                    <div class="pill-zinc">SEO Ready ✓</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="app-body">
-              <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-name);">Next.js 15 · 3D Signal Globe · SSRF Guard</div>
-              <h3 style="margin:0;font-size:17px;font-weight:700;">TraceVane — Site Health &amp; AI-Search Audit</h3>
-              <p style="margin:0;font-size:12.5px;line-height:1.6;color:var(--ink-secondary);" data-i18n="app1_desc">
-                1-click site health, TLS/security headers, and AI-Search (GEO) audit tool with 3D Signal Globe &amp; redirect-hop guard.
+              <h3 class="app-title" data-i18n="app1_title">TraceVane — Website Health &amp; Security Checker</h3>
+              <p class="app-desc" data-i18n="app1_desc">
+                Helps business owners and marketing teams inspect website speed, security, and AI search readiness in 10 seconds—no technical skills needed.
               </p>
+              <div class="font-mono tag-row">
+                <span class="elevated-box tech-tag">Next.js 15</span>
+                <span class="elevated-box tech-tag">3D Globe</span>
+                <span class="elevated-box tech-tag">TypeScript</span>
+              </div>
             </div>
           </div>
 
-          <div class="app-foot">
-            <a href="https://tracevane-five.vercel.app" target="_blank" rel="noopener noreferrer" class="app-foot-btn" data-i18n="live_demo">Live Demo ↗</a>
-            <a href="https://github.com/nuttaruj/tracevane" target="_blank" rel="noopener noreferrer" style="color:var(--ink-secondary);" data-i18n="source_code">Source Code ↗</a>
+          <div class="app-footer">
+            <a href="https://tracevane-five.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo" data-i18n="btn_demo">Try Live Demo ↗</a>
+            <a href="https://github.com/nuttaruj/tracevane" target="_blank" rel="noopener noreferrer" class="link-muted">GitHub ↗</a>
           </div>
         </article>
 
-        <!-- App 2: VouchDeck -->
         <article class="surface-card tilt-card app-card" data-tilt="true">
           <div>
-            <div class="mockup-wrap">
-              <div class="browser-frame" style="border-color:rgba(16,185,129,0.28);background:#0B111A;color:#F8FAFC;">
-                <div class="browser-bar" style="border-bottom:1px solid #1E293B;background:#0F172A;">
-                  <div class="dots">
-                    <span class="dot" style="background:#FB7185;"></span>
-                    <span class="dot" style="background:#FBBF24;"></span>
-                    <span class="dot" style="background:#34D399;"></span>
-                    <span style="margin-left:4px;color:#94A3B8;">vouchdeck.vercel.app</span>
+            <div class="mockup-stage">
+              <div class="browser-frame browser-frame-dark">
+                <div class="browser-bar browser-bar-dark">
+                  <div class="browser-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-amber"></span>
+                    <span class="dot-green"></span>
+                    <span class="font-mono browser-url">vouchdeck.vercel.app</span>
                   </div>
-                  <span class="live-pill" style="background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.35);color:#34D399;">
-                    <span class="live-dot" style="background:#34D399;"></span>LIVE
+                  <span class="live-badge-dark">
+                    <span class="live-dot live-badge-dot"></span>LIVE
                   </span>
                 </div>
-                <div style="padding:14px;display:flex;flex-direction:column;gap:10px;">
-                  <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div class="mockup-body">
+                  <div class="mockup-top">
                     <div>
-                      <div style="font-size:11px;font-weight:700;color:#FFFFFF;">QT-2026-001 · Tax Invoice</div>
-                      <div style="font-family:var(--font-mono);font-size:9px;color:#34D399;">VAT 7% + WHT 3% + PromptPay QR</div>
+                      <div class="mockup-heading-dark">Quote #QT-2026-001</div>
+                      <div class="mockup-sub-emerald">Client Approved · PromptPay Ready</div>
                     </div>
-                    <div style="border-radius:4px;background:#FFFFFF;padding:4px 8px;font-family:var(--font-mono);font-size:10px;font-weight:700;color:#0F172A;">฿46,800</div>
+                    <div class="price-pill">฿46,800</div>
                   </div>
-                  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-family:var(--font-mono);font-size:9px;">
-                    <div style="border-radius:4px;background:#1E293B;padding:4px 6px;color:#CBD5E1;">3D Card</div>
-                    <div style="border-radius:4px;background:#1E293B;padding:4px 6px;color:#CBD5E1;">Portal</div>
-                    <div style="border-radius:4px;background:#1E293B;padding:4px 6px;color:#CBD5E1;">A4 PDF</div>
+                  <div class="mockup-pills-3">
+                    <div class="pill-slate">VAT 7%</div>
+                    <div class="pill-slate">WHT 3%</div>
+                    <div class="pill-slate">PDF Print</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="app-body">
-              <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-name);">Next.js 15 · Three.js · PromptPay QR</div>
-              <h3 style="margin:0;font-size:17px;font-weight:700;">VouchDeck — Thai Tax Invoice &amp; Client Portal</h3>
-              <p style="margin:0;font-size:12.5px;line-height:1.6;color:var(--ink-secondary);" data-i18n="app2_desc">
-                3D interactive quote &amp; Thai tax invoice builder (VAT 7%, WHT 3%, PromptPay QR, A4 PDF) with Client Portal.
+              <h3 class="app-title" data-i18n="app2_title">VouchDeck — Online Quote &amp; Tax Invoice Portal</h3>
+              <p class="app-desc" data-i18n="app2_desc">
+                Lets freelancers and agencies create quotes with Thai tax calculations (VAT 7% / WHT 3%), PromptPay QR, and a client approval link in seconds.
               </p>
+              <div class="font-mono tag-row">
+                <span class="elevated-box tech-tag">Next.js 15</span>
+                <span class="elevated-box tech-tag">3D Preview</span>
+                <span class="elevated-box tech-tag">PromptPay QR</span>
+              </div>
             </div>
           </div>
 
-          <div class="app-foot">
-            <a href="https://vouchdeck.vercel.app" target="_blank" rel="noopener noreferrer" class="app-foot-btn" data-i18n="live_demo">Live Demo ↗</a>
-            <a href="https://github.com/nuttaruj/vouchdeck" target="_blank" rel="noopener noreferrer" style="color:var(--ink-secondary);" data-i18n="source_code">Source Code ↗</a>
+          <div class="app-footer">
+            <a href="https://vouchdeck.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo" data-i18n="btn_demo">Try Live Demo ↗</a>
+            <a href="https://github.com/nuttaruj/vouchdeck" target="_blank" rel="noopener noreferrer" class="link-muted">GitHub ↗</a>
           </div>
         </article>
 
-        <!-- App 3: SlotLatch -->
         <article class="surface-card tilt-card app-card" data-tilt="true">
           <div>
-            <div class="mockup-wrap">
-              <div class="browser-frame" style="background:#F8FAFC;color:#0F172A;">
-                <div class="browser-bar" style="border-bottom:1px solid #E2E8F0;background:#FFFFFF;">
-                  <div class="dots">
-                    <span class="dot" style="background:#FB7185;"></span>
-                    <span class="dot" style="background:#FBBF24;"></span>
-                    <span class="dot" style="background:#34D399;"></span>
-                    <span style="margin-left:4px;color:#64748B;">slotlatch.vercel.app</span>
+            <div class="mockup-stage">
+              <div class="browser-frame browser-frame-light">
+                <div class="browser-bar browser-bar-light">
+                  <div class="browser-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-amber"></span>
+                    <span class="dot-green"></span>
+                    <span class="font-mono browser-url">slotlatch.vercel.app</span>
                   </div>
-                  <span class="live-pill" style="background:#ECFDF5;border:1px solid #A7F3D0;color:#047857;">
-                    <span class="live-dot" style="background:#10B981;"></span>LIVE
+                  <span class="live-badge-light">
+                    <span class="live-dot live-badge-dot"></span>LIVE
                   </span>
                 </div>
-                <div style="padding:14px;display:flex;flex-direction:column;gap:10px;">
-                  <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div class="mockup-body">
+                  <div class="mockup-top">
                     <div>
-                      <div style="font-size:11px;font-weight:700;">4-Step Booking + Mutex</div>
-                      <div style="font-family:var(--font-mono);font-size:9px;color:#1D4ED8;">POST /api/v1/bookings</div>
+                      <div class="mockup-heading-light">Easy 4-Step Booking</div>
+                      <div class="mockup-sub-blue">Zero Double-Bookings Guaranteed</div>
                     </div>
-                    <div style="border-radius:4px;background:#1D4ED8;padding:4px 8px;font-family:var(--font-mono);font-size:9px;font-weight:700;color:#FFFFFF;">SERIALIZABLE</div>
+                    <div class="slot-pill">10:30 ✓</div>
                   </div>
-                  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px;font-family:var(--font-mono);font-size:9px;">
-                    <div style="border-radius:4px;background:#ECFDF5;border:1px solid #A7F3D0;padding:4px 6px;color:#047857;">201 OK · 12ms</div>
-                    <div style="border-radius:4px;background:#FFF1F2;border:1px solid #FECDD3;padding:4px 6px;color:#BE123C;">409 Conflict</div>
+                  <div class="mockup-pills-2">
+                    <div class="pill-emerald">Confirmed ✓</div>
+                    <div class="pill-zinc">Team Roles</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="app-body">
-              <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-name);">Next.js 15 · KeyedMutex / Postgres · RBAC</div>
-              <h3 style="margin:0;font-size:17px;font-weight:700;">SlotLatch — Concurrency-Safe Booking SaaS</h3>
-              <p style="margin:0;font-size:12.5px;line-height:1.6;color:var(--ink-secondary);" data-i18n="app3_desc">
-                1-line embeddable WordPress widget with live Race-Condition Simulator (201 vs 409 lock) &amp; 1-click RBAC dashboard.
+              <h3 class="app-title" data-i18n="app3_title">SlotLatch — Online Booking &amp; Schedule Widget</h3>
+              <p class="app-desc" data-i18n="app3_desc">
+                Drop-in appointment booking widget for WordPress &amp; business websites—prevents overlapping bookings and includes a clean team dashboard.
               </p>
+              <div class="font-mono tag-row">
+                <span class="elevated-box tech-tag">Next.js 15</span>
+                <span class="elevated-box tech-tag">WordPress Embed</span>
+                <span class="elevated-box tech-tag">Team RBAC</span>
+              </div>
             </div>
           </div>
 
-          <div class="app-foot">
-            <a href="https://slotlatch.vercel.app" target="_blank" rel="noopener noreferrer" class="app-foot-btn" data-i18n="live_demo">Live Demo ↗</a>
-            <a href="https://github.com/nuttaruj/slotlatch" target="_blank" rel="noopener noreferrer" style="color:var(--ink-secondary);" data-i18n="source_code">Source Code ↗</a>
+          <div class="app-footer">
+            <a href="https://slotlatch.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo" data-i18n="btn_demo">Try Live Demo ↗</a>
+            <a href="https://github.com/nuttaruj/slotlatch" target="_blank" rel="noopener noreferrer" class="link-muted">GitHub ↗</a>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section id="services" style="display:flex;flex-direction:column;gap:24px;">
+    <section id="services" class="services-section">
       <div>
-        <div class="eyebrow" data-i18n="srv_eyebrow">CAPABILITIES</div>
+        <div class="section-eyebrow" data-i18n="srv_eyebrow">How I Help Teams &amp; Clients</div>
         <h2 class="section-title" data-i18n="srv_title">What I Build &amp; Deliver</h2>
       </div>
-      <div class="grid-3">
-        <div class="surface-card" style="padding:24px;display:flex;flex-direction:column;gap:10px;">
-          <div style="font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--accent-gold);">01 · CORE SPECIALTY</div>
-          <h3 style="margin:0;font-size:17px;font-weight:700;" data-i18n="srv1_t">Custom WordPress &amp; WooCommerce</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65;color:var(--ink-secondary);" data-i18n="srv1_d">Custom themes &amp; plugins (PHP), WP-CLI, REST API integrations, Elementor / Divi / Oxygen / Bricks, ACF, WPML, speed optimization, and zero-downtime migration.</p>
+      <div class="services-grid">
+        <div class="surface-card service-card">
+          <div class="service-badge">01 · Websites &amp; Stores</div>
+          <h3 class="service-title" data-i18n="srv1_t">Custom WordPress &amp; WooCommerce</h3>
+          <p class="service-desc" data-i18n="srv1_d">Fast, SEO-friendly company websites and online stores tailored to your brand—built so marketing and content teams can manage pages effortlessly.</p>
         </div>
-        <div class="surface-card" style="padding:24px;display:flex;flex-direction:column;gap:10px;">
-          <div style="font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--accent-gold);">02 · WEB &amp; CLOUD</div>
-          <h3 style="margin:0;font-size:17px;font-weight:700;" data-i18n="srv2_t">Full Stack Web Applications</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65;color:var(--ink-secondary);" data-i18n="srv2_d">Modern web apps, internal tools, and business dashboards built with Next.js, React, TypeScript, Node.js, PostgreSQL / MySQL, Docker, and Cloudflare serverless.</p>
+        <div class="surface-card service-card">
+          <div class="service-badge">02 · Web Applications</div>
+          <h3 class="service-title" data-i18n="srv2_t">Full Stack Web Applications</h3>
+          <p class="service-desc" data-i18n="srv2_d">Customer portals, internal operations dashboards, and scalable backend APIs designed for clarity, speed, and long-term maintainability.</p>
         </div>
-        <div class="surface-card" style="padding:24px;display:flex;flex-direction:column;gap:10px;">
-          <div style="font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--accent-gold);">03 · AI &amp; AUTOMATED QA</div>
-          <h3 style="margin:0;font-size:17px;font-weight:700;" data-i18n="srv3_t">AI-Assisted Dev &amp; QA Tooling</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65;color:var(--ink-secondary);" data-i18n="srv3_d">MCP servers, multi-CLI AI workflows (Codex, Claude Code, Cursor, Gemini), and automated Playwright / axe-core UI, accessibility, and database verification.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- OPEN SOURCE -->
-    <section id="open-source" style="display:flex;flex-direction:column;gap:24px;">
-      <div class="section-head section-head-row">
-        <div>
-          <div class="eyebrow" data-i18n="oss_eyebrow">OPEN SOURCE</div>
-          <h2 class="section-title" data-i18n="oss_title">Selected GitHub Projects</h2>
-        </div>
-        <div class="filter-group" role="group" aria-label="Filter open source projects">
-          <button type="button" onclick="filterOss('all')" id="oss-all" class="filter-btn" data-i18n="filter_all">All</button>
-          <button type="button" onclick="filterOss('wp')" id="oss-wp" class="filter-btn" data-i18n="filter_wp">WordPress</button>
-          <button type="button" onclick="filterOss('ai')" id="oss-ai" class="filter-btn" data-i18n="filter_ai">AI &amp; QA</button>
-        </div>
-      </div>
-      <div id="oss-grid" class="grid-2"></div>
-    </section>
-
-    <!-- EXPERIENCE & STACK -->
-    <section id="experience" class="exp-grid" style="display:grid;gap:32px;">
-      <div style="display:flex;flex-direction:column;gap:20px;">
-        <div>
-          <div class="eyebrow" data-i18n="exp_eyebrow">BACKGROUND</div>
-          <h2 class="section-title" data-i18n="exp_title">Experience &amp; Education</h2>
-        </div>
-        <div class="surface-card" style="padding:24px;display:flex;flex-direction:column;gap:16px;">
-          <div class="exp-item" style="border-color:var(--accent-name);">
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-name);">Sep 2026 – Present</div>
-            <div style="font-size:14px;font-weight:700;">Tech Lead Full Stack Developer · WalnutZite</div>
-            <p style="margin:2px 0 0;font-size:12.5px;color:var(--ink-secondary);" data-i18n="exp1">Technical architecture and full-stack product delivery.</p>
-          </div>
-          <div class="exp-item">
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);">Jan 2026 – Present</div>
-            <div style="font-size:14px;font-weight:700;">Tech Lead Full Stack Developer · Kyni SEO</div>
-            <p style="margin:2px 0 0;font-size:12.5px;color:var(--ink-secondary);" data-i18n="exp2">Leading full-stack architecture and AI-powered SEO automation.</p>
-          </div>
-          <div class="exp-item">
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);">Aug 2016 – Present</div>
-            <div style="font-size:14px;font-weight:700;">Tech Lead Full Stack Developer · WalnutZtudio</div>
-            <p style="margin:2px 0 0;font-size:12.5px;color:var(--ink-secondary);" data-i18n="exp3">Custom web apps, business systems, and WordPress/WooCommerce delivery.</p>
-          </div>
-          <div class="exp-item">
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);">2018 – Present</div>
-            <div style="font-size:14px;font-weight:700;">Freelance Full Stack &amp; WordPress Developer</div>
-            <p style="margin:2px 0 0;font-size:12.5px;color:var(--ink-secondary);" data-i18n="exp4">WordPress/WooCommerce &amp; custom apps with 4.9–5.0 ★ client ratings.</p>
-          </div>
-          <div class="exp-item">
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);">Aug 2014 – Aug 2016</div>
-            <div style="font-size:14px;font-weight:700;">Front-End Web Developer · MM Alliance Co., Ltd.</div>
-            <p style="margin:2px 0 0;font-size:12.5px;color:var(--ink-secondary);" data-i18n="exp5">Responsive W3C-compliant front-end interfaces.</p>
-          </div>
-          <div class="exp-item" style="border-color:var(--accent-gold);">
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-gold);">2010 – 2014 · EDUCATION</div>
-            <div style="font-size:14px;font-weight:700;">B.Sc. in Information Technology · Bangkok University</div>
-            <p style="margin:2px 0 0;font-size:12.5px;color:var(--ink-secondary);">Thai (Native) · English (Working proficiency)</p>
-          </div>
-        </div>
-      </div>
-
-      <div id="stack" style="display:flex;flex-direction:column;gap:20px;">
-        <div>
-          <div class="eyebrow" data-i18n="stk_eyebrow">TOOLBOX</div>
-          <h2 class="section-title" data-i18n="stk_title">Technical Stack</h2>
-        </div>
-        <div class="grid-2">
-          <div class="surface-card" style="padding:20px;display:flex;flex-direction:column;gap:10px;">
-            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-name);">WordPress &amp; CMS</div>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;">
-              <span class="elevated-box chip">WordPress</span><span class="elevated-box chip">WooCommerce</span>
-              <span class="elevated-box chip">WP-CLI</span><span class="elevated-box chip">WP REST API</span>
-              <span class="elevated-box chip">Bricks / Oxygen</span><span class="elevated-box chip">ACF · WPML</span>
-            </div>
-          </div>
-          <div class="surface-card" style="padding:20px;display:flex;flex-direction:column;gap:10px;">
-            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-name);">Frontend</div>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;">
-              <span class="elevated-box chip">Next.js</span><span class="elevated-box chip">React</span>
-              <span class="elevated-box chip">TypeScript</span><span class="elevated-box chip">Tailwind CSS</span>
-              <span class="elevated-box chip">Three.js / Canvas</span>
-            </div>
-          </div>
-          <div class="surface-card" style="padding:20px;display:flex;flex-direction:column;gap:10px;">
-            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-name);">Backend, DB &amp; Cloud</div>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;">
-              <span class="elevated-box chip">Node.js</span><span class="elevated-box chip">PHP 8</span>
-              <span class="elevated-box chip">Python · Rust</span><span class="elevated-box chip">PostgreSQL</span>
-              <span class="elevated-box chip">Docker · Cloudflare</span>
-            </div>
-          </div>
-          <div class="surface-card" style="padding:20px;display:flex;flex-direction:column;gap:10px;">
-            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-name);">AI Tools, QA &amp; DevOps</div>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;">
-              <span class="elevated-box chip">Codex CLI</span><span class="elevated-box chip">Claude Code</span>
-              <span class="elevated-box chip">MCP SDK</span><span class="elevated-box chip">Playwright</span>
-              <span class="elevated-box chip">axe-core · Vitest</span>
-            </div>
-          </div>
+        <div class="surface-card service-card">
+          <div class="service-badge">03 · Quality &amp; Teamwork</div>
+          <h3 class="service-title" data-i18n="srv3_t">AI Workflows &amp; Automated Testing</h3>
+          <p class="service-desc" data-i18n="srv3_d">Practical AI tooling and automated UI/accessibility checks that catch bugs early and help engineering teams ship smoothly on schedule.</p>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="surface-card contact-box">
-      <div style="max-width:560px;display:flex;flex-direction:column;gap:8px;">
-        <div class="eyebrow" data-i18n="cnt_eyebrow">GET IN TOUCH</div>
-        <h2 class="section-title" data-i18n="cnt_title">Let’s build something reliable together.</h2>
-        <p style="margin:0;font-size:14px;line-height:1.6;color:var(--ink-secondary);" data-i18n="cnt_sub">
-          Available for Remote Freelance projects and select Full-Time Tech Lead / Senior Full Stack roles. Bangkok, Thailand.
+    <section id="open-source" class="oss-section">
+      <div class="section-header section-header-row">
+        <div>
+          <div class="section-eyebrow" data-i18n="oss_eyebrow">Open Source</div>
+          <h2 class="section-title" data-i18n="oss_title">Community Tools &amp; Plugins on GitHub</h2>
+        </div>
+        <div class="oss-filter-bar">
+          <button onclick="filterOss('all')" id="oss-all" class="oss-filter-btn">All</button>
+          <button onclick="filterOss('wp')" id="oss-wp" class="oss-filter-btn">WordPress</button>
+          <button onclick="filterOss('ai')" id="oss-ai" class="oss-filter-btn">AI &amp; QA</button>
+        </div>
+      </div>
+
+      <div id="oss-grid" class="oss-grid"></div>
+    </section>
+
+    <section id="experience" class="exp-skills-grid">
+      <div class="exp-col">
+        <div>
+          <div class="section-eyebrow" data-i18n="exp_eyebrow">Track Record</div>
+          <h2 class="exp-title-sm" data-i18n="exp_title">Experience &amp; Education</h2>
+        </div>
+        <div class="surface-card exp-card">
+          <div class="exp-item exp-item-active">
+            <div class="exp-date exp-date-active">Sep 2026 – Present</div>
+            <div class="exp-role">Tech Lead Full Stack Developer · WalnutZite</div>
+            <p class="exp-summary" data-i18n="exp1">Product architecture and end-to-end full-stack delivery.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-date">Jan 2026 – Present</div>
+            <div class="exp-role">Tech Lead Full Stack Developer · Kyni SEO</div>
+            <p class="exp-summary" data-i18n="exp2">Leading full-stack architecture and AI-powered SEO automation.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-date">Aug 2016 – Present</div>
+            <div class="exp-role">Tech Lead Full Stack Developer · WalnutZtudio</div>
+            <p class="exp-summary" data-i18n="exp3">Custom web apps, business systems, and WordPress/WooCommerce delivery.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-date">2018 – Present</div>
+            <div class="exp-role">Freelance Full Stack &amp; WordPress Developer</div>
+            <p class="exp-summary" data-i18n="exp4">WordPress/WooCommerce &amp; custom web solutions with 4.9–5.0 ★ client ratings.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-date">Aug 2014 – Aug 2016</div>
+            <div class="exp-role">Front-End Web Developer · MM Alliance Co., Ltd.</div>
+            <p class="exp-summary" data-i18n="exp5">Responsive, W3C-compliant front-end websites for business clients.</p>
+          </div>
+          <div class="exp-item exp-item-edu">
+            <div class="exp-date exp-date-edu">2010 – 2014 · Education</div>
+            <div class="exp-role">B.Sc. in Information Technology · Bangkok University</div>
+            <p class="exp-summary">Thai (Native) · English (Working proficiency)</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="stack" class="skills-col">
+        <div>
+          <div class="section-eyebrow" data-i18n="stk_eyebrow">Skills &amp; Tools</div>
+          <h2 class="exp-title-sm" data-i18n="stk_title">Core Capabilities &amp; Technologies</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="surface-card skill-card">
+            <div class="skill-cat" data-i18n="stk1">Websites &amp; CMS</div>
+            <div class="skill-tags">
+              <span class="elevated-box skill-pill">WordPress</span>
+              <span class="elevated-box skill-pill">WooCommerce</span>
+              <span class="elevated-box skill-pill">Elementor / Bricks</span>
+              <span class="elevated-box skill-pill">WPML · ACF</span>
+              <span class="elevated-box skill-pill">Technical SEO</span>
+            </div>
+          </div>
+          <div class="surface-card skill-card">
+            <div class="skill-cat" data-i18n="stk2">Frontend &amp; UX</div>
+            <div class="skill-tags">
+              <span class="elevated-box skill-pill">Next.js</span>
+              <span class="elevated-box skill-pill">React</span>
+              <span class="elevated-box skill-pill">TypeScript</span>
+              <span class="elevated-box skill-pill">Tailwind CSS</span>
+              <span class="elevated-box skill-pill">Responsive UI</span>
+            </div>
+          </div>
+          <div class="surface-card skill-card">
+            <div class="skill-cat" data-i18n="stk3">Backend &amp; Cloud</div>
+            <div class="skill-tags">
+              <span class="elevated-box skill-pill">Node.js</span>
+              <span class="elevated-box skill-pill">PHP 8</span>
+              <span class="elevated-box skill-pill">Python · Rust</span>
+              <span class="elevated-box skill-pill">PostgreSQL · MySQL</span>
+              <span class="elevated-box skill-pill">Docker · Cloudflare</span>
+            </div>
+          </div>
+          <div class="surface-card skill-card">
+            <div class="skill-cat" data-i18n="stk4">Team &amp; Quality Tools</div>
+            <div class="skill-tags">
+              <span class="elevated-box skill-pill">Codex · Claude · Cursor</span>
+              <span class="elevated-box skill-pill">Playwright QA</span>
+              <span class="elevated-box skill-pill">Accessibility (WCAG)</span>
+              <span class="elevated-box skill-pill">Git / CI-CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="surface-card contact-card">
+      <div class="contact-copy">
+        <div class="section-eyebrow" data-i18n="cnt_eyebrow">Let’s Connect</div>
+        <h2 class="section-title" data-i18n="cnt_title">Looking for a Tech Lead or Full Stack partner?</h2>
+        <p class="contact-sub" data-i18n="cnt_sub">
+          Happy to chat about full-time Tech Lead roles, project collaborations, or custom web builds. Based in Bangkok, available for Remote &amp; Hybrid teams.
         </p>
       </div>
-      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
-        <button type="button" onclick="copyEmail(this)" class="btn-secondary" style="font-family:var(--font-mono);font-size:12px;">
-          nuttaruj@gmail.com (Copy)
-        </button>
-        <a href="mailto:nuttaruj@gmail.com" class="btn-primary" style="font-size:12px;" data-i18n="cnt_btn">
-          Send Email →
-        </a>
+      <div class="contact-actions">
+        <button onclick="copyEmail(this)" class="btn-copy">nuttaruj@gmail.com (Copy)</button>
+        <a href="mailto:nuttaruj@gmail.com" class="btn-email" data-i18n="cnt_btn">Send Email →</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Nuttaruj Sattanom</span>
-      <div style="display:flex;align-items:center;gap:20px;font-weight:600;">
+      <span>© 2026 Nuttaruj Sattanom · Bangkok, Thailand</span>
+      <div class="footer-links">
         <a href="https://github.com/nuttaruj" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://fastwork.com/user/nuttaruj" target="_blank" rel="noopener noreferrer">Fastwork</a>
       </div>
     </div>
   </footer>
 
-  <script src="script.js?v=9"></script>
+  <script src="script.js?v=10"></script>
 </body>
 </html>
