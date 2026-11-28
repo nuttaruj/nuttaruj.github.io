@@ -35,6 +35,8 @@ const translations = {
     "featured.sub": "เว็บแอป Full Stack ออนไลน์บน Vercel",
     "p.liveDemo": "Live Demo ↗",
     "p.sourceCode": "Source Code ↗",
+    "p.traceTitle": "TraceVane — ระบบสแกนสุขภาพเว็บ ความปลอดภัย & AI Search Audit",
+    "p.traceDesc": "เครื่องมือสแกนสุขภาพเว็บ ความปลอดภัย (SSL/Headers) และความพร้อม AI Search (GEO) ในคลิกเดียว พร้อม 3D Signal Globe และ SSRF redirect-hop guard",
     "p.vouchTitle": "VouchDeck — ระบบใบเสนอราคา ใบกำกับภาษีไทย & Client Portal",
     "p.vouchDesc": "ระบบสร้างใบเสนอราคาและใบกำกับภาษีไทยแบบ 3D Interactive (VAT 7%, หัก ณ ที่จ่าย 3%, PromptPay QR, A4 PDF) พร้อม Client Portal และ Zero-Config Demo Mode",
     "p.slotTitle": "SlotLatch — ระบบจองคิวฝังเว็บ WordPress & กันจองซ้อน",
