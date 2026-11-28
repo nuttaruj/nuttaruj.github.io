@@ -1,173 +1,383 @@
-const translations = {
+const I18N = {
+  en: {
+    nav_apps: "Work & Demos",
+    nav_services: "How I Help",
+    nav_oss: "Open Source",
+    nav_exp: "Experience",
+    nav_stack: "Skills",
+    nav_contact: "Let’s Talk",
+    hero_badge: "Open to Work & Select Projects · Bangkok & Remote",
+    hero_first: "Nuttaruj",
+    hero_last: "Sattanom",
+    hero_role: "Tech Lead · Full Stack & WordPress Architect",
+    hero_bio:
+      "Over 10 years helping businesses and product teams build user-friendly websites and web applications—delivered on time with clear communication and reliable support (4.9–5.0 ★ client ratings).",
+    cta_apps: "View Live Work →",
+    card_name: "Nuttaruj Sattanom",
+    card_loc: "Bangkok, Thailand · Hybrid / Remote",
+    card_pill: "Collaborator",
+    cap1_t: "Business Websites & E-Commerce",
+    cap1_d: "WordPress & WooCommerce sites that teams can easily update.",
+    cap2_t: "Custom Web Applications",
+    cap2_d: "Dashboards, booking flows & internal tools built for daily users.",
+    cap3_t: "Team Planning & On-Time Delivery",
+    cap3_d: "System planning, quality checks & AI workflow automation.",
+    cap4_t: "Clear Communication · BKK & Remote",
+    cap4_d: "Smooth collaboration with HR, PMs, designers & stakeholders.",
+    kpi_yrs: "Experience",
+    kpi_rat: "Client Rating",
+    kpi_live: "Live Demos",
+    apps_eyebrow: "Featured Live Demos",
+    apps_title: "Real Web Apps You Can Try Right Now",
+    apps_sub: "No sign-up needed — click any live demo to test the user experience.",
+    app1_title: "TraceVane — Website Health & Security Checker",
+    app1_desc:
+      "Helps business owners and marketing teams inspect website speed, security, and AI search readiness in 10 seconds—no technical skills needed.",
+    app2_title: "VouchDeck — Online Quote & Tax Invoice Portal",
+    app2_desc:
+      "Lets freelancers and agencies create quotes with Thai tax calculations (VAT 7% / WHT 3%), PromptPay QR, and a client approval link in seconds.",
+    app3_title: "SlotLatch — Online Booking & Schedule Widget",
+    app3_desc:
+      "Drop-in appointment booking widget for WordPress & business websites—prevents overlapping bookings and includes a clean team dashboard.",
+    btn_demo: "Try Live Demo ↗",
+    srv_eyebrow: "How I Help Teams & Clients",
+    srv_title: "What I Build & Deliver",
+    srv1_t: "Custom WordPress & WooCommerce",
+    srv1_d:
+      "Fast, SEO-friendly company websites and online stores tailored to your brand—built so marketing and content teams can manage pages effortlessly.",
+    srv2_t: "Full Stack Web Applications",
+    srv2_d:
+      "Customer portals, internal operations dashboards, and scalable backend APIs designed for clarity, speed, and long-term maintainability.",
+    srv3_t: "AI Workflows & Automated Testing",
+    srv3_d:
+      "Practical AI tooling and automated UI/accessibility checks that catch bugs early and help engineering teams ship smoothly on schedule.",
+    oss_eyebrow: "Open Source",
+    oss_title: "Community Tools & Plugins on GitHub",
+    exp_eyebrow: "Track Record",
+    exp_title: "Experience & Education",
+    exp1: "Product architecture and end-to-end full-stack delivery.",
+    exp2: "Leading full-stack architecture and AI-powered SEO automation.",
+    exp3: "Custom web apps, business systems, and WordPress/WooCommerce delivery.",
+    exp4: "WordPress/WooCommerce & custom web solutions with 4.9–5.0 ★ client ratings.",
+    exp5: "Responsive, W3C-compliant front-end websites for business clients.",
+    stk_eyebrow: "Skills & Tools",
+    stk_title: "Core Capabilities & Technologies",
+    stk1: "Websites & CMS",
+    stk2: "Frontend & UX",
+    stk3: "Backend & Cloud",
+    stk4: "Team & Quality Tools",
+    cnt_eyebrow: "Let’s Connect",
+    cnt_title: "Looking for a Tech Lead or Full Stack partner?",
+    cnt_sub:
+      "Happy to chat about full-time Tech Lead roles, project collaborations, or custom web builds. Based in Bangkok, available for Remote & Hybrid teams.",
+    cnt_btn: "Send Email →"
+  },
   th: {
-    skip: "ข้ามไปยังเนื้อหาหลัก",
-    "nav.services": "บริการ",
-    "nav.projects": "ผลงาน GitHub",
-    "nav.experience": "ประสบการณ์",
-    "nav.stack": "ทักษะ",
-    "nav.contact": "ติดต่อ",
-    "hero.badge": "เปิดรับงาน Freelance และพิจารณา Full-time บางตำแหน่ง · กรุงเทพฯ / Remote",
-    "hero.title1": "พัฒนาเว็บแอปและระบบธุรกิจ",
-    "hero.title2": "WordPress & AI-Assisted Full Stack",
-    "hero.subtitle": "ณัฐรุจน์ ศรัทธาน้อม (Nuttaruj Sattanom) — Tech Lead & Full Stack Developer ประสบการณ์กว่า 10 ปี พัฒนาเว็บแอปพลิเคชัน, ระบบ WordPress/WooCommerce และแบ็กเอนด์ธุรกิจ (คะแนนรีวิว 4.9–5.0 ★)",
-    "hero.ctaProjects": "ดูผลงานบน GitHub",
-    "hero.ctaFastwork": "Fastwork (4.9–5.0 ★)",
-    "hero.location": "กรุงเทพมหานคร, ประเทศไทย",
-    "metrics.exp": "ประสบการณ์พัฒนาเว็บ (ตั้งแต่ปี 2014)",
-    "metrics.rating": "คะแนนรีวิวจากลูกค้าจริง",
-    "metrics.focus": "เว็บไซต์ WordPress, Web App และ API",
-    "metrics.lead": "วางสถาปัตยกรรม, API และส่งมอบงาน",
-    "services.eyebrow": "ความเชี่ยวชาญ",
-    "services.title": "บริการและระบบที่เชี่ยวชาญ",
-    "services.desc": "ดูแลครบวงจรตั้งแต่วางโครงสร้าง พัฒนาระบบ ทดสอบอัตโนมัติ จนถึงส่งมอบและดูแลต่อ",
-    "services.c1.badge": "ความถนัดหลัก",
-    "services.c1.title": "Custom WordPress & WooCommerce",
-    "services.c1.body": "พัฒนา Theme และ Plugin เฉพาะทาง (PHP), WP-CLI, เชื่อมต่อ REST API, ปรับแต่ง Elementor / Divi / Oxygen / Bricks, ACF, WPML, ปรับความเร็วเว็บ และย้ายโฮสติ้ง",
-    "services.c2.badge": "เว็บแอปและระบบธุรกิจ",
-    "services.c2.title": "Full Stack Web Application & ระบบธุรกิจ",
-    "services.c2.body": "พัฒนาเว็บแอปพลิเคชันและ Dashboard ธุรกิจด้วย Next.js, React, TypeScript, Node.js, PostgreSQL / MySQL, Docker และ Cloudflare serverless",
-    "services.c3.badge": "Open-Source Ecosystem",
-    "services.c3.title": "AI-Assisted Dev & QA Automation",
-    "services.c3.body": "พัฒนา MCP Servers และ Multi-CLI Workflow สำหรับ Codex, Claude Code, Cursor, Gemini พร้อมระบบทดสอบ UI, Accessibility และฐานข้อมูลอัตโนมัติด้วย Playwright / axe-core",
-    "projects.eyebrow": "Open Source",
-    "projects.title": "ผลงานเด่นบน GitHub",
-    "featured.eyebrow": "Featured Live Apps · ทดลองใช้งานจริง",
-    "featured.sub": "เว็บแอป Full Stack ออนไลน์บน Vercel",
-    "p.liveDemo": "Live Demo ↗",
-    "p.sourceCode": "Source Code ↗",
-    "p.traceTitle": "TraceVane — ระบบสแกนสุขภาพเว็บ ความปลอดภัย & AI Search Audit",
-    "p.traceDesc": "เครื่องมือสแกนสุขภาพเว็บ ความปลอดภัย (SSL/Headers) และความพร้อม AI Search (GEO) ในคลิกเดียว พร้อม 3D Signal Globe และ SSRF redirect-hop guard",
-    "p.vouchTitle": "VouchDeck — ระบบใบเสนอราคา ใบกำกับภาษีไทย & Client Portal",
-    "p.vouchDesc": "ระบบสร้างใบเสนอราคาและใบกำกับภาษีไทยแบบ 3D Interactive (VAT 7%, หัก ณ ที่จ่าย 3%, PromptPay QR, A4 PDF) พร้อม Client Portal และ Zero-Config Demo Mode",
-    "p.slotTitle": "SlotLatch — ระบบจองคิวฝังเว็บ WordPress & กันจองซ้อน",
-    "p.slotDesc": "ระบบจองคิวฝังเว็บ WordPress ด้วยโค้ดบรรทัดเดียว พร้อมตัวจำลองกันจองซ้อนแบบ Real-time (201 vs 409 lock) และ Dashboard แบ่งสิทธิ์ RBAC",
-    "filter.all": "ทั้งหมด",
-    "filter.wp": "WordPress",
-    "filter.ai": "AI & QA",
-    "p.wplab": "ชุดเครื่องมือจัดการและอัตโนมัติสำหรับ WordPress (Local, REST API, SSH, Docker) รองรับ Page Builders, WooCommerce และปลั๊กอินเสริม PHP",
-    "p.docs": "หน้าแนะนำการใช้งาน ↗",
-    "p.gold": "ปลั๊กอิน WordPress (PHP) และ Widget แสดงราคาทองคำสำหรับติดตั้งบนเว็บไซต์ธุรกิจและการเงิน",
-    "p.hermes": "Add-on สำหรับ Home Assistant Supervisor รวม Hermes Agent และ Web UI ผ่าน Ingress พร้อม Setup Terminal รองรับสถาปัตยกรรม amd64 และ aarch64",
-    "p.suiteTitle": "ชุดเครื่องมือ Rolepod AI & QA",
-    "p.suiteDesc": "ชุดเครื่องมือ Open-Source สำหรับนักพัฒนา ครอบคลุม Multi-CLI Workflow (rolepod), ทดสอบ UI & WCAG ด้วย Playwright (uiproof), ตรวจ Schema PostgreSQL (dblab), ระบบความจำ Rust (brain) และตรวจ SEO/GEO/AEO (seo)",
-    "exp.eyebrow": "ประวัติการทำงาน",
-    "exp.title": "ประสบการณ์และการศึกษา",
-    "exp.walnutzite": "วางสถาปัตยกรรมระบบและพัฒนาซอฟต์แวร์แบบ Full Stack",
-    "exp.kyni": "วางโครงสร้างและพัฒนาแพลตฟอร์ม SEO Automation แบบ Full Stack",
-    "exp.studio": "ออกแบบและพัฒนา Custom Web Application, ระบบธุรกิจ และโซลูชัน WordPress / WooCommerce ครบวงจรให้ลูกค้าองค์กร",
-    "exp.fastwork": "พัฒนาเว็บไซต์ WordPress / WooCommerce, Custom Web Application และดูแลปรับปรุงระบบให้ลูกค้าธุรกิจและองค์กร (คะแนนรีวิว 4.9–5.0 ★)",
-    "exp.mma": "พัฒนาส่วนติดต่อผู้ใช้ (Front-End) และเว็บไซต์ตามมาตรฐาน W3C Standards",
-    "exp.eduTitle": "วิทยาศาสตรบัณฑิต (เทคโนโลยีสารสนเทศ) · มหาวิทยาลัยกรุงเทพ",
-    "exp.eduDesc": "ภาษา: ภาษาไทย (เจ้าของภาษา / เชี่ยวชาญ) · ภาษาอังกฤษ (ระดับปานกลาง สื่อสารและทำงานได้)",
-    "stack.eyebrow": "เทคโนโลยีที่ใช้",
-    "stack.title": "Technical Stack",
-    "stack.fe": "Frontend",
-    "stack.be": "Backend, ฐานข้อมูล & Cloud",
-    "stack.ai": "AI Coding Tools, QA & DevOps",
-    "contact.eyebrow": "ติดต่องาน",
-    "contact.title": "พร้อมร่วมงานทั้ง Freelance และ Full-time บางตำแหน่ง",
-    "contact.desc": "ทำงานแบบ Remote ได้เต็มรูปแบบ (ประจำอยู่กรุงเทพฯ) รับงาน Freelance (ประเมินราคาตามขอบเขตงาน) และพิจารณาตำแหน่ง Full-Time ระดับ Tech Lead / Senior Full Stack ที่เหมาะสม",
-    "contact.copy": "คัดลอก",
-    "contact.copied": "คัดลอกแล้ว",
-    "contact.emailBtn": "ส่งอีเมลติดต่อ"
+    nav_apps: "ผลงานเดโม",
+    nav_services: "บริการ & ความถนัด",
+    nav_oss: "Open Source",
+    nav_exp: "ประสบการณ์",
+    nav_stack: "ทักษะ",
+    nav_contact: "พูดคุยงาน",
+    hero_badge: "เปิดรับงานและโอกาส Tech Lead · กรุงเทพฯ & Remote",
+    hero_first: "ณัฐรุจน์",
+    hero_last: "ศรัทธาน้อม",
+    hero_role: "Tech Lead · สถาปนิกเว็บแอป & WordPress ครบวงจร",
+    hero_bio:
+      "สร้างเว็บไซต์และเว็บแอปที่ใช้งานง่าย ส่งมอบงานตรงเวลา พร้อมประสบการณ์ดูแลโปรเจกต์ครบวงจรและทำงานร่วมกับทีมมากว่า 10 ปี (คะแนนรีวิวจากลูกค้า 4.9–5.0 ★)",
+    cta_apps: "ลองเล่นผลงานจริง →",
+    card_name: "ณัฐรุจน์ ศรัทธาน้อม",
+    card_loc: "กรุงเทพฯ · ทำงานร่วมกับทีมได้ทั้ง Hybrid / Remote",
+    card_pill: "พร้อมร่วมงาน",
+    cap1_t: "เว็บไซต์ธุรกิจ & อีคอมเมิร์ซ (WordPress)",
+    cap1_d: "ร้านค้าออนไลน์และเว็บบริษัทที่ทีมงานแก้ไขเนื้อหาต่อเองได้ง่าย",
+    cap2_t: "เว็บแอปพลิเคชันครบวงจร",
+    cap2_d: "ระบบหลังบ้าน แดชบอร์ด และระบบจองคิวที่ออกแบบให้คนใช้งานจริงชอบ",
+    cap3_t: "วางแผนระบบและดูแลทีมส่งมอบงาน",
+    cap3_d: "คุมคุณภาพ ทดสอบก่อนขึ้นจริง และลดงานซ้ำด้วยระบบอัตโนมัติ",
+    cap4_t: "สื่อสารชัดเจน · กรุงเทพฯ & Remote",
+    cap4_d:
+      "คุยงานรู้เรื่อง แปลโจทย์ธุรกิจเป็นระบบจริง ร่วมงานกับ HR, PM และดีไซเนอร์ได้ราบรื่น",
+    kpi_yrs: "ประสบการณ์",
+    kpi_rat: "คะแนนรีวิว",
+    kpi_live: "แอปใช้งานจริง",
+    apps_eyebrow: "ตัวอย่างผลงานที่เปิดใช้งานจริง",
+    apps_title: "เว็บแอปเดโมที่กดลองใช้งานได้ทันที",
+    apps_sub: "ไม่ต้องสมัครสมาชิก กดทดลองใช้งานจริงจากมุมมองลูกค้าได้เลยครับ",
+    app1_title: "TraceVane — ระบบเช็กสุขภาพและความปลอดภัยเว็บไซต์",
+    app1_desc:
+      "ช่วยให้เจ้าของธุรกิจและทีมการตลาดตรวจความเร็ว ความปลอดภัย และความพร้อมของเว็บได้ใน 10 วินาที โดยไม่ต้องมีพื้นฐานด้านโค้ด",
+    app2_title: "VouchDeck — ระบบทำใบเสนอราคาและใบกำกับภาษีออนไลน์",
+    app2_desc:
+      "สร้างใบเสนอราคา คำนวณ VAT 7% / หัก ณ ที่จ่าย 3% พร้อม QR รับเงินและส่งลิงก์ให้ลูกค้ากดอนุมัติได้ทันที",
+    app3_title: "SlotLatch — ระบบจองคิวออนไลน์ติดหน้าเว็บ",
+    app3_desc:
+      "วิดเจ็ตจองคิวนัดหมายสำหรับติดบนเว็บ WordPress และเว็บบริษัท ป้องกันคิวชนกัน พร้อมหน้าจัดการคิวสำหรับทีมงาน",
+    btn_demo: "ทดลองใช้งานจริง ↗",
+    srv_eyebrow: "วิธีที่ผมช่วยทีมและธุรกิจของคุณ",
+    srv_title: "งานที่ออกแบบและส่งมอบ",
+    srv1_t: "เว็บไซต์ธุรกิจและร้านค้า WordPress",
+    srv1_d:
+      "เว็บบริษัทและร้านค้าออนไลน์ที่โหลดไว รองรับ SEO และออกแบบให้ทีมการตลาดอัปเดตข้อมูลเองได้สะดวก",
+    srv2_t: "เว็บแอปพลิเคชันและระบบภายในองค์กร",
+    srv2_d:
+      "สร้างพอร์ทัลลูกค้า ระบบหลังบ้าน และแดชบอร์ดบริหารงานที่ใช้งานง่าย เสถียร และต่อยอดระยะยาวได้",
+    srv3_t: "ระบบอัตโนมัติและการทดสอบคุณภาพ",
+    srv3_d:
+      "นำ AI และระบบทดสอบอัตโนมัติมาช่วยตรวจสอบหน้าเว็บและลดข้อผิดพลาดก่อนส่งมอบงานตรงเวลา",
+    oss_eyebrow: "Open Source",
+    oss_title: "เครื่องมือที่พัฒนาแบ่งปันบน GitHub",
+    exp_eyebrow: "ประวัติการทำงาน",
+    exp_title: "ประสบการณ์และการศึกษา",
+    exp1: "ออกแบบสถาปัตยกรรมระบบและพัฒนาผลิตภัณฑ์เว็บแอปครบวงจร",
+    exp2: "วางโครงสร้างระบบ Full Stack และระบบ SEO อัตโนมัติ",
+    exp3: "พัฒนาเว็บแอป ระบบธุรกิจ และโซลูชัน WordPress/WooCommerce",
+    exp4: "พัฒนาเว็บไซต์และระบบเฉพาะทางให้ลูกค้าองค์กร คะแนนรีวิว 4.9–5.0 ★",
+    exp5: "พัฒนาหน้าเว็บไซต์ Responsive ตามมาตรฐานสากล",
+    stk_eyebrow: "ทักษะและเครื่องมือ",
+    stk_title: "เทคโนโลยีและความเชี่ยวชาญหลัก",
+    stk1: "เว็บไซต์ & CMS",
+    stk2: "หน้าเว็บ & ประสบการณ์ผู้ใช้",
+    stk3: "ระบบหลังบ้าน & คลาวด์",
+    stk4: "การทำงานร่วมกับทีม & QA",
+    cnt_eyebrow: "ติดต่อพูดคุย",
+    cnt_title: "กำลังมองหา Tech Lead หรือพาร์ทเนอร์พัฒนาเว็บอยู่หรือเปล่าครับ?",
+    cnt_sub:
+      "ยินดีพูดคุยทั้งตำแหน่ง Tech Lead, งานที่ปรึกษาระบบ หรือโปรเจกต์พัฒนาเว็บครบวงจร (กรุงเทพฯ / Remote)",
+    cnt_btn: "ส่งอีเมลพูดคุย →"
   }
 };
 
-const originalEn = {};
-document.querySelectorAll("[data-i18n]").forEach((el) => {
-  originalEn[el.dataset.i18n] = el.textContent;
-});
+const OSS_PROJECTS = [
+  {
+    cat: "wp",
+    stack: "WordPress · Automation",
+    title: "rolepod-wplab & rolepod-wp",
+    descEn:
+      "WordPress automation toolkit for managing pages, WooCommerce stores, and site updates cleanly.",
+    descTh:
+      "ชุดเครื่องมือจัดการเว็บไซต์ WordPress และร้านค้า WooCommerce แบบอัตโนมัติ",
+    link: "https://github.com/nuttaruj/rolepod-wplab",
+    link2: "https://nuttaruj.github.io/rolepod-wplab/",
+    link2Label: "Live Docs ↗"
+  },
+  {
+    cat: "wp",
+    stack: "WordPress Plugin",
+    title: "wz-gold-price",
+    descEn:
+      "Lightweight WordPress plugin for displaying live gold prices cleanly inside business and finance websites.",
+    descTh:
+      "ปลั๊กอินแสดงราคาทองคำแบบเรียลไทม์สำหรับเว็บไซต์ธุรกิจและการเงิน",
+    link: "https://github.com/nuttaruj/wz-gold-price"
+  },
+  {
+    cat: "ai",
+    stack: "Smart Home · Add-on",
+    title: "hermes-homeassistant",
+    descEn:
+      "Easy-to-install Home Assistant add-on with built-in web interface and multi-architecture support.",
+    descTh:
+      "ส่วนเสริมสำหรับระบบ Home Assistant ที่ติดตั้งง่ายพร้อมหน้าควบคุมผ่านเว็บ",
+    link: "https://github.com/nuttaruj/hermes-homeassistant"
+  },
+  {
+    cat: "ai",
+    stack: "Quality & Productivity Suite",
+    title: "Rolepod AI & QA Tooling Suite (rolepod group)",
+    descEn:
+      "Open-source developer toolkit for automated UI testing (uiproof), database checks (dblab), local memory (brain), and SEO audits (seo).",
+    descTh:
+      "ชุดเครื่องมือช่วยทีมพัฒนาตรวจสอบคุณภาพหน้าเว็บ ฐานข้อมูล และ SEO อัตโนมัติ",
+    link: "https://github.com/nuttaruj"
+  }
+];
 
 let currentLang = "en";
-const langBtn = document.getElementById("lang-toggle");
+let currentCat = "all";
 
 function applyLang(lang) {
-  currentLang = lang;
-  document.documentElement.lang = lang;
+  currentLang = lang === "th" ? "th" : "en";
+  document.documentElement.lang = currentLang;
+  const langBtn = document.getElementById("lang-toggle");
+  if (langBtn) {
+    langBtn.textContent = currentLang === "en" ? "TH" : "EN";
+  }
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.dataset.i18n;
-    if (lang === "th" && translations.th[key]) {
-      el.textContent = translations.th[key];
-    } else if (originalEn[key]) {
-      el.textContent = originalEn[key];
+    const key = el.getAttribute("data-i18n");
+    if (I18N[currentLang][key]) {
+      el.textContent = I18N[currentLang][key];
     }
   });
-  langBtn.textContent = lang === "en" ? "TH" : "EN";
-  try {
-    localStorage.setItem("nuttaruj_lang", lang);
-  } catch (_) {}
+  filterOss(currentCat);
 }
 
-langBtn?.addEventListener("click", () => {
+function toggleLang() {
   applyLang(currentLang === "en" ? "th" : "en");
-});
-
-const params = new URLSearchParams(window.location.search);
-const initialParam = params.get("lang");
-let savedLang = null;
-try {
-  savedLang = localStorage.getItem("nuttaruj_lang");
-} catch (_) {}
-if (initialParam === "th" || (!initialParam && savedLang === "th")) {
-  applyLang("th");
 }
 
-// Theme toggle
-const themeBtn = document.getElementById("theme-toggle");
-function applyTheme(theme) {
-  document.documentElement.setAttribute("data-theme", theme);
-  try {
-    localStorage.setItem("nuttaruj_theme", theme);
-  } catch (_) {}
+function toggleTheme() {
+  const root = document.documentElement;
+  const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+  root.setAttribute("data-theme", next);
+  const icon = document.getElementById("theme-icon");
+  if (icon) {
+    icon.textContent = next === "light" ? "☾" : "☀";
+  }
 }
 
-let savedTheme = null;
-try {
-  savedTheme = localStorage.getItem("nuttaruj_theme");
-} catch (_) {}
-if (savedTheme === "light" || savedTheme === "dark") {
-  applyTheme(savedTheme);
+function filterOss(cat) {
+  currentCat = cat;
+  ["all", "wp", "ai"].forEach((id) => {
+    const btn = document.getElementById("oss-" + id);
+    if (!btn) return;
+    btn.style.background = id === cat ? "var(--accent-cta)" : "transparent";
+    btn.style.color = id === cat ? "#FFFFFF" : "var(--ink-secondary)";
+  });
+  const grid = document.getElementById("oss-grid");
+  if (!grid) return;
+  const list =
+    cat === "all" ? OSS_PROJECTS : OSS_PROJECTS.filter((p) => p.cat === cat);
+  grid.innerHTML = list
+    .map(
+      (p) => `
+    <article class="surface-card oss-card">
+      <div>
+        <div class="oss-stack">${p.stack}</div>
+        <h3 class="oss-title">${p.title}</h3>
+        <p class="oss-desc">${currentLang === "th" ? p.descTh : p.descEn}</p>
+      </div>
+      <div class="oss-links">
+        <a href="${p.link}" target="_blank" rel="noopener noreferrer" class="link-accent">GitHub ↗</a>
+        ${
+          p.link2
+            ? `<a href="${p.link2}" target="_blank" rel="noopener noreferrer" class="link-muted">${p.link2Label}</a>`
+            : ""
+        }
+      </div>
+    </article>
+  `
+    )
+    .join("");
 }
 
-themeBtn?.addEventListener("click", () => {
-  const cur = document.documentElement.getAttribute("data-theme") || "dark";
-  applyTheme(cur === "dark" ? "light" : "dark");
-});
+function copyEmail(btn) {
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText("nuttaruj@gmail.com").catch(() => {});
+  }
+  btn.textContent = currentLang === "th" ? "คัดลอกแล้ว!" : "Copied!";
+  setTimeout(() => {
+    btn.textContent = "nuttaruj@gmail.com (Copy)";
+  }, 1500);
+}
 
-// Project category filtering
-const filterBtns = document.querySelectorAll(".filter-btn");
-const projectCards = document.querySelectorAll(".project-card");
-
-filterBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const filter = btn.dataset.filter;
-    filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
-    projectCards.forEach((card) => {
-      const cats = (card.dataset.category || "").split(" ");
-      card.classList.toggle("hidden", filter !== "all" && !cats.includes(filter));
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!reducedMotion) {
+  document.querySelectorAll('[data-tilt="true"]').forEach((card) => {
+    card.addEventListener("mousemove", (e) => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform = `perspective(1200px) rotateY(${x * 3.5}deg) rotateX(${-y * 3.5}deg) translateY(-2px)`;
+    });
+    card.addEventListener("mouseleave", () => {
+      card.style.transform =
+        "perspective(1200px) rotateY(0deg) rotateX(0deg) translateY(0px)";
     });
   });
-});
+}
 
-// Spotlight cursor tracking
-document.querySelectorAll(".spotlight").forEach((el) => {
-  el.addEventListener("mousemove", (e) => {
-    const rect = el.getBoundingClientRect();
-    el.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-    el.style.setProperty("--my", `${e.clientY - rect.top}px`);
-  });
-});
+(function initWarm3D() {
+  const canvas = document.getElementById("hero-3d-canvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
 
-// Copy email
-const copyBtn = document.getElementById("copy-email");
-copyBtn?.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText("nuttaruj@gmail.com");
-    copyBtn.textContent = currentLang === "th" ? translations.th["contact.copied"] : "Copied!";
-    setTimeout(() => {
-      copyBtn.textContent = currentLang === "th" ? translations.th["contact.copy"] : "Copy";
-    }, 1800);
-  } catch (_) {
-    window.location.href = "mailto:nuttaruj@gmail.com";
+  let w = 0;
+  let h = 0;
+  let mx = 0;
+  let my = 0;
+  let t = 0;
+
+  const ORBS = [
+    { bx: 0.72, by: 0.28, bz: 1.0, r: 220, speed: 0.7, colorKey: "blue" },
+    { bx: 0.22, by: 0.72, bz: 0.85, r: 190, speed: 0.5, colorKey: "amber" },
+    { bx: 0.82, by: 0.76, bz: 0.75, r: 170, speed: 0.9, colorKey: "mint" }
+  ];
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = canvas.clientWidth;
+    h = canvas.clientHeight;
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
-});
+  resize();
+  window.addEventListener("resize", resize);
+
+  if (!reducedMotion) {
+    window.addEventListener("mousemove", (e) => {
+      mx = (e.clientX / window.innerWidth - 0.5) * 34;
+      my = (e.clientY / window.innerHeight - 0.5) * 24;
+    });
+  }
+
+  function render() {
+    ctx.clearRect(0, 0, w, h);
+    const isLight =
+      document.documentElement.getAttribute("data-theme") !== "dark";
+
+    const palette = isLight
+      ? {
+          blue: "37, 99, 235, 0.14",
+          amber: "245, 158, 11, 0.13",
+          mint: "16, 185, 129, 0.12"
+        }
+      : {
+          blue: "59, 130, 246, 0.20",
+          amber: "245, 158, 11, 0.12",
+          mint: "52, 211, 153, 0.12"
+        };
+
+    ORBS.forEach((o, i) => {
+      const cx = w * o.bx + Math.sin(t * o.speed + i * 2) * 26 + mx * o.bz;
+      const cy = h * o.by + Math.cos(t * o.speed + i) * 20 + my * o.bz;
+      const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, o.r);
+      grad.addColorStop(0, `rgba(${palette[o.colorKey]})`);
+      grad.addColorStop(1, "rgba(0, 0, 0, 0)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, o.r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    ctx.lineWidth = 1.25;
+    for (let r = 0; r < 5; r++) {
+      ctx.strokeStyle = isLight
+        ? `rgba(37, 99, 235, ${0.06 - r * 0.008})`
+        : `rgba(96, 165, 250, ${0.09 - r * 0.012})`;
+      ctx.beginPath();
+      for (let x = 0; x <= w; x += 40) {
+        const y =
+          h * (0.58 + r * 0.07) +
+          Math.sin(x * 0.004 + t * 0.8 + r * 0.6) * (22 + r * 4) +
+          my * 0.3;
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+    }
+
+    if (!reducedMotion) {
+      t += 0.012;
+      requestAnimationFrame(render);
+    }
+  }
+
+  render();
+})();
+
+const urlParams = new URLSearchParams(window.location.search);
+const initialLang = urlParams.get("lang") === "th" ? "th" : "en";
+applyLang(initialLang);
