@@ -655,6 +655,23 @@ h2 {
   color: #fff;
 }
 
+.featured-apps-block {
+  margin-bottom: 24px;
+}
+
+.featured-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.featured-card {
+  border-color: rgba(16, 185, 129, 0.28);
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

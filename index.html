@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
@@ -181,6 +181,40 @@
             <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter.all">All</button>
             <button type="button" class="filter-btn" data-filter="wordpress" data-i18n="filter.wp">WordPress</button>
             <button type="button" class="filter-btn" data-filter="ai" data-i18n="filter.ai">AI &amp; QA</button>
+          </div>
+        </div>
+
+        <div class="featured-apps-block">
+          <div class="featured-header">
+            <span class="eyebrow" data-i18n="featured.eyebrow">Featured Live Apps</span>
+            <span class="mono-tag" data-i18n="featured.sub">Interactive Full-Stack Demos on Vercel</span>
+          </div>
+          <div class="projects-grid">
+            <article class="card spotlight project-card featured-card" data-category="ai">
+              <div class="project-top">
+                <span class="mono-tag">Next.js 15 · TypeScript · Three.js · PromptPay QR</span>
+                <a class="ext-link" href="https://vouchdeck.vercel.app" target="_blank" rel="noopener" data-i18n="p.liveDemo">Live Demo ↗</a>
+              </div>
+              <h3 data-i18n="p.vouchTitle">VouchDeck — Instant Quote, Thai Tax Invoice &amp; Client Portal</h3>
+              <p data-i18n="p.vouchDesc">3D interactive quote &amp; Thai tax invoice builder (VAT 7%, WHT 3%, PromptPay QR, A4 PDF) with Client Portal &amp; Zero-Config Demo Mode.</p>
+              <div class="card-links">
+                <a href="https://vouchdeck.vercel.app" target="_blank" rel="noopener" data-i18n="p.liveDemo">Live Demo ↗</a>
+                <a href="https://github.com/nuttaruj/vouchdeck" target="_blank" rel="noopener" data-i18n="p.sourceCode">Source Code ↗</a>
+              </div>
+            </article>
+
+            <article class="card spotlight project-card featured-card" data-category="wordpress ai">
+              <div class="project-top">
+                <span class="mono-tag">Next.js 15 · TypeScript · Three.js · KeyedMutex / Postgres</span>
+                <a class="ext-link" href="https://slotlatch.vercel.app" target="_blank" rel="noopener" data-i18n="p.liveDemo">Live Demo ↗</a>
+              </div>
+              <h3 data-i18n="p.slotTitle">SlotLatch — Embeddable Booking Widget &amp; Concurrency-Safe SaaS</h3>
+              <p data-i18n="p.slotDesc">1-line embeddable booking widget for WordPress &amp; websites with live Race-Condition Simulator (201 vs 409 lock) and 1-click RBAC dashboard.</p>
+              <div class="card-links">
+                <a href="https://slotlatch.vercel.app" target="_blank" rel="noopener" data-i18n="p.liveDemo">Live Demo ↗</a>
+                <a href="https://github.com/nuttaruj/slotlatch" target="_blank" rel="noopener" data-i18n="p.sourceCode">Source Code ↗</a>
+              </div>
+            </article>
           </div>
         </div>
 
@@ -359,6 +393,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>
