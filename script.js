@@ -51,6 +51,9 @@ const I18N = {
     srv3_t: "AI Workflows & Automated Testing",
     srv3_d:
       "Practical AI tooling and automated UI/accessibility checks that catch bugs early and help engineering teams ship smoothly on schedule.",
+    srv4_t: "Deployment & Server Management",
+    srv4_d:
+      "I set up and maintain the servers behind the apps I build: Docker-based deployment, Linux servers on Vultr and Linode, AWS Lightsail for budget-friendly hosting, and Cloudflare for DNS, SSL and security. Chosen to keep hosting costs low for small and mid-size businesses.",
     oss_eyebrow: "Open Source",
     oss_title: "Community Tools & Plugins on GitHub",
     exp_eyebrow: "Track Record",
@@ -125,6 +128,9 @@ const I18N = {
     srv3_t: "ระบบอัตโนมัติและการทดสอบคุณภาพ",
     srv3_d:
       "นำ AI และระบบทดสอบอัตโนมัติมาช่วยตรวจสอบหน้าเว็บและลดข้อผิดพลาดก่อนส่งมอบงานตรงเวลา",
+    srv4_t: "ติดตั้งและดูแลเซิร์ฟเวอร์",
+    srv4_d:
+      "ผมติดตั้งและดูแลเซิร์ฟเวอร์ให้ระบบที่พัฒนาเองทั้งหมด ใช้ Docker, เซิร์ฟเวอร์ Linux บน Vultr และ Linode, AWS Lightsail สำหรับงานที่ต้องการต้นทุนต่ำ และ Cloudflare สำหรับ DNS, SSL และความปลอดภัย เลือกเครื่องมือที่ค่าใช้จ่ายเหมาะกับธุรกิจขนาดเล็กถึงกลาง",
     oss_eyebrow: "Open Source",
     oss_title: "เครื่องมือที่พัฒนาแบ่งปันบน GitHub",
     exp_eyebrow: "ประวัติการทำงาน",

@@ -1047,6 +1047,10 @@ button {
   }
 }
 
+.service-card-wide {
+  grid-column: 1 / -1;
+}
+
 .service-card {
   border-radius: 1.5rem;
   padding: 1.5rem;
