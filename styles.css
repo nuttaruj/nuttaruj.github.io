@@ -1047,6 +1047,10 @@ button {
   }
 }
 
+.service-card-wide {
+  grid-column: 1 / -1;
+}
+
 .service-card {
   border-radius: 1.5rem;
   padding: 1.5rem;
@@ -1240,6 +1244,14 @@ button {
   font-size: 0.875rem;
   font-weight: 700;
   margin-top: 0.125rem;
+}
+
+.exp-bullets {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
 }
 
 .exp-summary {
